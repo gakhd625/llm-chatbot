@@ -116,6 +116,23 @@ def inject_global_styles() -> None:
                 color: rgba(178,198,255,0.96);
             }
 
+            .stChatMessage pre,
+            .stChatMessage code,
+            .stChatMessage pre code {
+                background: rgba(12,24,41,0.9) !important;
+                color: #f6f9ff !important;
+                border-radius: 12px;
+                border: 1px solid rgba(92,120,176,0.45);
+                padding: 0.65rem 0.8rem;
+                box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
+            }
+
+            .stChatMessage pre code {
+                padding: 0;
+                border: none;
+                box-shadow: none;
+            }
+
             .stChatMessage a {
                 color: #86a9ff;
                 text-decoration: underline;
@@ -128,6 +145,10 @@ def inject_global_styles() -> None:
                 color: #f4f7ff;
                 font-size: 1rem;
                 padding: 0.95rem 1.1rem;
+            }
+
+            [data-testid="stChatInput"] textarea::placeholder {
+                color: rgba(202,216,252,0.85);
             }
 
             [data-testid="stChatInput"] > div:first-child {
